@@ -1,0 +1,1260 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="20for7Pets – Premium Hunde-Spielzeug & Zubehör. Liebevoll ausgewählt für deinen treuen Begleiter. Entdecke hochwertiges Spielzeug, kuschelige Betten und mehr.">
+    <meta name="keywords" content="Hundespielzeug, Hundezubehör, Premium Hundeprodukte, Hundebett, Hundefutter, 20for7Pets">
+    <meta name="author" content="20for7Pets">
+    <meta property="og:title" content="20for7Pets – Premium Hundezubehör & Spielzeug">
+    <meta property="og:description" content="Liebevoll kuratiertes Hunde-Spielzeug & Zubehör für deinen besten Freund.">
+    <meta property="og:type" content="website">
+    <title>20for7Pets – Premium Hundezubehör & Spielzeug</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐾</text></svg>">
+</head>
+<body>
+    <!-- ========== ANNOUNCEMENT BAR ========== -->
+    <div class="announcement-bar">
+        <div class="announcement-content">
+            <span>🐾 <strong>Gratis Versand</strong> ab 49€ Bestellwert</span>
+            <span class="announcement-divider">|</span>
+            <span>🎁 Neukunden-Rabatt: <strong>15% mit Code WOOF15</strong></span>
+            <span class="announcement-divider">|</span>
+            <span>⭐ Über <strong>12.000 zufriedene Hundebesitzer</strong></span>
+        </div>
+    </div>
+
+    <!-- ========== HEADER / NAVIGATION ========== -->
+    <header class="main-header" id="mainHeader">
+        <div class="header-container">
+            <div class="header-left">
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menü öffnen">
+                    <span></span><span></span><span></span>
+                </button>
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">🐾</span>
+                    <span class="logo-text">
+                        <span class="logo-main">20for7</span><span class="logo-accent">Pets</span>
+                    </span>
+                </a>
+            </div>
+
+            <nav class="main-nav" id="mainNav">
+                <ul class="nav-list">
+                    <li class="nav-item active"><a href="index.html">Startseite</a></li>
+                    <li class="nav-item has-dropdown">
+                        <a href="#shop">Shop <i class="fas fa-chevron-down"></i></a>
+                        <div class="mega-dropdown">
+                            <div class="mega-col">
+                                <h4>🧸 Spielzeug</h4>
+                                <ul>
+                                    <li><a href="#kauspieleug">Kauspielzeug</a></li>
+                                    <li><a href="#interaktiv">Interaktives Spielzeug</a></li>
+                                    <li><a href="#pluesch">Plüschtiere</a></li>
+                                    <li><a href="#apportieren">Wurf- & Apportierspielzeug</a></li>
+                                </ul>
+                            </div>
+                            <div class="mega-col">
+                                <h4>🛏️ Betten & Möbel</h4>
+                                <ul>
+                                    <li><a href="#orthopädisch">Orthopädische Betten</a></li>
+                                    <li><a href="#kuschel">Kuschelhöhlen</a></li>
+                                    <li><a href="#outdoor">Outdoor-Betten</a></li>
+                                    <li><a href="#decken">Kuscheldecken</a></li>
+                                </ul>
+                            </div>
+                            <div class="mega-col">
+                                <h4>🍖 Futter & Snacks</h4>
+                                <ul>
+                                    <li><a href="#trockenfutter">Premium Trockenfutter</a></li>
+                                    <li><a href="#nassfutter">Nassfutter</a></li>
+                                    <li><a href="#leckerlis">Leckerlis & Snacks</a></li>
+                                    <li><a href="#nahrungsergänzung">Nahrungsergänzung</a></li>
+                                </ul>
+                            </div>
+                            <div class="mega-col mega-highlight">
+                                <div class="mega-promo">
+                                    <span class="mega-badge">🔥 Bestseller</span>
+                                    <h4>Royal Comfort Hundebett</h4>
+                                    <p>Unser meistverkauftes orthopädisches Bett – jetzt mit 20% Rabatt!</p>
+                                    <a href="#hauptprodukt" class="mega-cta">Jetzt entdecken →</a>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-item"><a href="#bestseller">Bestseller</a></li>
+                    <li class="nav-item"><a href="#bundles">Bundles</a></li>
+                    <li class="nav-item"><a href="#about">Über uns</a></li>
+                    <li class="nav-item"><a href="pages/admin.html">Dashboard</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-right">
+                <div class="search-container" id="searchContainer">
+                    <button class="icon-btn search-toggle" id="searchToggle" aria-label="Suche">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <div class="search-overlay" id="searchOverlay">
+                        <div class="search-box">
+                            <i class="fas fa-search"></i>
+                            <input type="text" placeholder="Was suchst du für deinen Liebling?" id="searchInput" autocomplete="off">
+                            <button class="search-close" id="searchClose"><i class="fas fa-times"></i></button>
+                        </div>
+                        <div class="search-suggestions" id="searchSuggestions">
+                            <p class="search-hint">Beliebte Suchbegriffe:</p>
+                            <div class="search-tags">
+                                <span class="search-tag">Hundebett</span>
+                                <span class="search-tag">Kauspielzeug</span>
+                                <span class="search-tag">Plüschtier</span>
+                                <span class="search-tag">Leckerlis</span>
+                                <span class="search-tag">Kuschelhöhle</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <a href="pages/account.html" class="icon-btn" aria-label="Mein Konto">
+                    <i class="fas fa-user"></i>
+                </a>
+                <button class="icon-btn wishlist-btn" aria-label="Wunschliste" id="wishlistBtn">
+                    <i class="fas fa-heart"></i>
+                    <span class="badge" id="wishlistCount">0</span>
+                </button>
+                <button class="icon-btn cart-btn" aria-label="Warenkorb" id="cartBtn">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="badge" id="cartCount">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ========== MOBILE MENU OVERLAY ========== -->
+    <div class="mobile-nav-overlay" id="mobileNavOverlay">
+        <div class="mobile-nav-content">
+            <div class="mobile-nav-header">
+                <span class="logo">
+                    <span class="logo-icon">🐾</span>
+                    <span class="logo-text"><span class="logo-main">20for7</span><span class="logo-accent">Pets</span></span>
+                </span>
+                <button class="mobile-close-btn" id="mobileCloseBtn"><i class="fas fa-times"></i></button>
+            </div>
+            <ul class="mobile-nav-list">
+                <li><a href="index.html" class="active">🏠 Startseite</a></li>
+                <li class="mobile-dropdown">
+                    <a href="#" class="mobile-dropdown-toggle">🛍️ Shop <i class="fas fa-chevron-down"></i></a>
+                    <ul class="mobile-dropdown-menu">
+                        <li><a href="#spielzeug">Spielzeug</a></li>
+                        <li><a href="#betten">Betten & Möbel</a></li>
+                        <li><a href="#futter">Futter & Snacks</a></li>
+                        <li><a href="#zubehoer">Zubehör</a></li>
+                    </ul>
+                </li>
+                <li><a href="#bestseller">⭐ Bestseller</a></li>
+                <li><a href="#bundles">🎁 Bundles</a></li>
+                <li><a href="#about">💛 Über uns</a></li>
+                <li><a href="pages/account.html">👤 Mein Konto</a></li>
+                <li><a href="pages/admin.html">📊 Dashboard</a></li>
+            </ul>
+            <div class="mobile-nav-footer">
+                <a href="tel:+4930123456789" class="mobile-contact"><i class="fas fa-phone"></i> +49 30 1234 567 89</a>
+                <a href="mailto:woof@20for7pets.de" class="mobile-contact"><i class="fas fa-envelope"></i> woof@20for7pets.de</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== CART SIDEBAR ========== -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>🛒 Dein Warenkorb</h3>
+            <button class="cart-close" id="cartClose"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-body" id="cartBody">
+            <div class="cart-empty" id="cartEmpty">
+                <i class="fas fa-shopping-bag"></i>
+                <p>Dein Warenkorb ist noch leer</p>
+                <span>Entdecke unsere Produkte und mach deinen Liebling glücklich!</span>
+                <a href="#shop" class="btn btn-primary" onclick="closeCart()">Jetzt stöbern</a>
+            </div>
+            <div class="cart-items" id="cartItems"></div>
+        </div>
+        <div class="cart-footer" id="cartFooter" style="display:none;">
+            <div class="cart-subtotal">
+                <span>Zwischensumme</span>
+                <span id="cartSubtotal">0,00 €</span>
+            </div>
+            <div class="cart-shipping">
+                <span>Versand</span>
+                <span id="cartShipping">Wird berechnet</span>
+            </div>
+            <div class="cart-total">
+                <span>Gesamt</span>
+                <span id="cartTotal">0,00 €</span>
+            </div>
+            <div class="cart-progress">
+                <div class="cart-progress-bar">
+                    <div class="cart-progress-fill" id="cartProgressFill"></div>
+                </div>
+                <p class="cart-progress-text" id="cartProgressText">Noch <strong>49,00 €</strong> bis zum kostenlosen Versand!</p>
+            </div>
+            <button class="btn btn-primary btn-full">Zur Kasse gehen</button>
+            <button class="btn btn-outline btn-full" onclick="closeCart()">Weiter einkaufen</button>
+        </div>
+    </div>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+            <div class="paw-prints">
+                <span class="paw" style="top:15%;left:8%;animation-delay:0s">🐾</span>
+                <span class="paw" style="top:65%;left:5%;animation-delay:1.5s">🐾</span>
+                <span class="paw" style="top:30%;right:12%;animation-delay:0.8s">🐾</span>
+                <span class="paw" style="top:75%;right:8%;animation-delay:2.2s">🐾</span>
+            </div>
+        </div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <span class="hero-badge animate-fadeInUp">🏆 Nr.1 Premium Hundezubehör</span>
+                <h1 class="hero-title animate-fadeInUp delay-1">
+                    Liebevoll kuratiert.<br>
+                    <span class="text-gradient">Für deinen besten Freund.</span>
+                </h1>
+                <p class="hero-subtitle animate-fadeInUp delay-2">
+                    Entdecke handverlesenes Hunde-Spielzeug und hochwertiges Zubehör, das deinen Vierbeiner glücklich macht – und dich stolz. Weil dein Hund 20 Stunden am Tag für dich da ist, 7 Tage die Woche.
+                </p>
+                <div class="hero-buttons animate-fadeInUp delay-3">
+                    <a href="#hauptprodukt" class="btn btn-primary btn-lg">
+                        <i class="fas fa-crown"></i> Bestseller entdecken
+                    </a>
+                    <a href="#shop" class="btn btn-outline-light btn-lg">
+                        Für deinen Hund shoppen <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                <div class="hero-trust animate-fadeInUp delay-4">
+                    <div class="hero-trust-item">
+                        <div class="trust-stars">★★★★★</div>
+                        <span>4.9/5 (2.847 Bewertungen)</span>
+                    </div>
+                    <div class="hero-trust-item">
+                        <i class="fas fa-truck"></i>
+                        <span>Gratis Versand ab 49€</span>
+                    </div>
+                    <div class="hero-trust-item">
+                        <i class="fas fa-undo"></i>
+                        <span>30 Tage Rückgabe</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image animate-fadeInRight">
+                <div class="hero-product-card">
+                    <div class="hero-product-badge">🔥 Bestseller 2024</div>
+                    <div class="hero-product-img">
+                        <img src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=600&h=600&fit=crop" alt="Royal Comfort Hundebett – Premium orthopädisches Bett" loading="eager">
+                    </div>
+                    <div class="hero-product-info">
+                        <h3>Royal Comfort Hundebett</h3>
+                        <p>Orthopädisch • Memory Foam • Waschbar</p>
+                        <div class="hero-product-price">
+                            <span class="price-old">129,99 €</span>
+                            <span class="price-new">99,99 €</span>
+                            <span class="price-save">-23%</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="floating-badge floating-1">
+                    <i class="fas fa-shield-alt"></i> Tierärztlich empfohlen
+                </div>
+                <div class="floating-badge floating-2">
+                    <i class="fas fa-award"></i> Premium Qualität
+                </div>
+            </div>
+        </div>
+        <div class="hero-wave">
+            <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+                <path d="M0,60 C360,120 720,0 1080,60 C1260,90 1380,80 1440,60 L1440,120 L0,120 Z" fill="white"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- ========== CATEGORY HIGHLIGHTS ========== -->
+    <section class="categories-section" id="shop">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">🛍️ Kategorien</span>
+                <h2 class="section-title">Stöbere in unseren <span class="text-gradient">Lieblingskategorien</span></h2>
+                <p class="section-subtitle">Von kuscheligen Betten bis hin zu robustem Spielzeug – alles, was dein Hund verdient.</p>
+            </div>
+            <div class="category-grid">
+                <a href="#spielzeug" class="category-card" data-category="spielzeug">
+                    <div class="category-icon">
+                        <img src="https://images.unsplash.com/photo-1535930749574-1399327ce78f?w=400&h=400&fit=crop" alt="Hundespielzeug">
+                    </div>
+                    <h3>Spielzeug</h3>
+                    <p>42 Produkte</p>
+                    <span class="category-arrow"><i class="fas fa-arrow-right"></i></span>
+                </a>
+                <a href="#betten" class="category-card" data-category="betten">
+                    <div class="category-icon">
+                        <img src="https://images.unsplash.com/photo-1601758124510-52d02ddb7cbd?w=400&h=400&fit=crop" alt="Hundebetten">
+                    </div>
+                    <h3>Betten & Höhlen</h3>
+                    <p>28 Produkte</p>
+                    <span class="category-arrow"><i class="fas fa-arrow-right"></i></span>
+                </a>
+                <a href="#futter" class="category-card" data-category="futter">
+                    <div class="category-icon">
+                        <img src="https://images.unsplash.com/photo-1568640347023-a616a30bc3bd?w=400&h=400&fit=crop" alt="Hundefutter">
+                    </div>
+                    <h3>Futter & Snacks</h3>
+                    <p>35 Produkte</p>
+                    <span class="category-arrow"><i class="fas fa-arrow-right"></i></span>
+                </a>
+                <a href="#zubehoer" class="category-card" data-category="zubehoer">
+                    <div class="category-icon">
+                        <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=400&h=400&fit=crop" alt="Hundezubehör">
+                    </div>
+                    <h3>Zubehör</h3>
+                    <p>53 Produkte</p>
+                    <span class="category-arrow"><i class="fas fa-arrow-right"></i></span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== HAUPTPRODUKT FOKUS ========== -->
+    <section class="featured-product" id="hauptprodukt">
+        <div class="container">
+            <div class="featured-grid">
+                <div class="featured-gallery">
+                    <div class="featured-main-img">
+                        <span class="featured-badge">🏆 Bestseller Nr. 1</span>
+                        <img src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=800&h=800&fit=crop" alt="Royal Comfort Hundebett" id="featuredMainImg">
+                    </div>
+                    <div class="featured-thumbs">
+                        <button class="thumb active" data-img="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=800&h=800&fit=crop">
+                            <img src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=150&h=150&fit=crop" alt="Ansicht 1">
+                        </button>
+                        <button class="thumb" data-img="https://images.unsplash.com/photo-1601758124510-52d02ddb7cbd?w=800&h=800&fit=crop">
+                            <img src="https://images.unsplash.com/photo-1601758124510-52d02ddb7cbd?w=150&h=150&fit=crop" alt="Ansicht 2">
+                        </button>
+                        <button class="thumb" data-img="https://images.unsplash.com/photo-1583337130417-13571571d694?w=800&h=800&fit=crop">
+                            <img src="https://images.unsplash.com/photo-1583337130417-13571571d694?w=150&h=150&fit=crop" alt="Ansicht 3">
+                        </button>
+                        <button class="thumb" data-img="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=800&h=800&fit=crop">
+                            <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=150&h=150&fit=crop" alt="Ansicht 4">
+                        </button>
+                    </div>
+                </div>
+                <div class="featured-info">
+                    <div class="featured-labels">
+                        <span class="label label-bestseller">Bestseller</span>
+                        <span class="label label-limited">Limitierte Edition</span>
+                    </div>
+                    <h2 class="featured-title">Royal Comfort Hundebett – Premium Orthopädisch</h2>
+                    <div class="featured-rating">
+                        <div class="stars">★★★★★</div>
+                        <span class="rating-text">4.9 (847 Bewertungen)</span>
+                        <span class="rating-sold">|  2.340+ verkauft</span>
+                    </div>
+                    <p class="featured-description">
+                        Das Royal Comfort Hundebett ist weit mehr als nur ein Schlafplatz – es ist ein Ort der Geborgenheit für deinen Liebling.
+                        Mit innovativem Memory-Foam-Kern, samtigem Bezug und rutschfester Unterseite bietet es optimalen Komfort und Unterstützung für Gelenke und Wirbelsäule.
+                        Entwickelt mit Tierärzten, geliebt von tausenden Hunden.
+                    </p>
+                    <div class="featured-price-box">
+                        <div class="featured-price">
+                            <span class="price-old">129,99 €</span>
+                            <span class="price-new">99,99 €</span>
+                        </div>
+                        <span class="price-save-badge">Du sparst 30,00 € (-23%)</span>
+                        <p class="price-hint">inkl. MwSt. • Kostenloser Versand</p>
+                    </div>
+
+                    <div class="featured-variants">
+                        <div class="variant-group">
+                            <label>Größe:</label>
+                            <div class="variant-options">
+                                <button class="variant-btn">S (60×45cm)</button>
+                                <button class="variant-btn active">M (80×60cm)</button>
+                                <button class="variant-btn">L (100×75cm)</button>
+                                <button class="variant-btn">XL (120×90cm)</button>
+                            </div>
+                        </div>
+                        <div class="variant-group">
+                            <label>Farbe:</label>
+                            <div class="variant-options">
+                                <button class="color-btn active" style="background: #b8d4e3;" title="Himmelblau"></button>
+                                <button class="color-btn" style="background: #e8c4b8;" title="Roségold"></button>
+                                <button class="color-btn" style="background: #c5c5c5;" title="Silbergrau"></button>
+                                <button class="color-btn" style="background: #d4c5a0;" title="Sandbeige"></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="featured-actions">
+                        <div class="quantity-selector">
+                            <button class="qty-btn qty-minus">−</button>
+                            <input type="number" value="1" min="1" max="10" class="qty-input" id="featuredQty">
+                            <button class="qty-btn qty-plus">+</button>
+                        </div>
+                        <button class="btn btn-primary btn-lg add-to-cart-main" data-id="royal-comfort" data-name="Royal Comfort Hundebett" data-price="99.99" data-img="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=150&h=150&fit=crop">
+                            <i class="fas fa-shopping-bag"></i> In den Warenkorb
+                        </button>
+                        <button class="btn btn-icon wishlist-toggle" data-id="royal-comfort" aria-label="Zur Wunschliste">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+
+                    <div class="featured-benefits">
+                        <div class="benefit-item">
+                            <i class="fas fa-truck"></i>
+                            <div>
+                                <strong>Kostenloser Versand</strong>
+                                <span>Lieferung in 2–3 Werktagen</span>
+                            </div>
+                        </div>
+                        <div class="benefit-item">
+                            <i class="fas fa-undo"></i>
+                            <div>
+                                <strong>30 Tage Rückgabe</strong>
+                                <span>Kostenlos & unkompliziert</span>
+                            </div>
+                        </div>
+                        <div class="benefit-item">
+                            <i class="fas fa-shield-alt"></i>
+                            <div>
+                                <strong>2 Jahre Garantie</strong>
+                                <span>Qualitätsversprechen</span>
+                            </div>
+                        </div>
+                        <div class="benefit-item">
+                            <i class="fas fa-paw"></i>
+                            <div>
+                                <strong>Tierärztlich empfohlen</strong>
+                                <span>Gelenk- & rückenschonend</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FILTER & PRODUCTS ========== -->
+    <section class="products-section" id="bestseller">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">⭐ Bestseller</span>
+                <h2 class="section-title">Unsere <span class="text-gradient">beliebtesten Produkte</span></h2>
+                <p class="section-subtitle">Handverlesen, qualitätsgeprüft und von tausenden Hundebesitzern geliebt.</p>
+            </div>
+
+            <div class="filter-bar" id="filterBar">
+                <div class="filter-tabs">
+                    <button class="filter-tab active" data-filter="alle">Alle</button>
+                    <button class="filter-tab" data-filter="spielzeug">Spielzeug</button>
+                    <button class="filter-tab" data-filter="betten">Betten</button>
+                    <button class="filter-tab" data-filter="futter">Futter</button>
+                    <button class="filter-tab" data-filter="zubehoer">Zubehör</button>
+                </div>
+                <div class="filter-sort">
+                    <select id="sortSelect" class="sort-select">
+                        <option value="beliebt">Beliebteste zuerst</option>
+                        <option value="preis-auf">Preis aufsteigend</option>
+                        <option value="preis-ab">Preis absteigend</option>
+                        <option value="neu">Neuheiten</option>
+                        <option value="bewertung">Beste Bewertung</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="products-grid" id="productsGrid">
+                <!-- Product 1 -->
+                <div class="product-card" data-category="spielzeug" data-price="24.99" data-rating="4.8" data-date="2024-01">
+                    <div class="product-img">
+                        <span class="product-badge badge-bestseller">Bestseller</span>
+                        <img src="https://images.unsplash.com/photo-1535930749574-1399327ce78f?w=400&h=400&fit=crop" alt="KönigsBall – Unzerstörbarer Spielball" loading="lazy">
+                        <div class="product-actions-overlay">
+                            <button class="action-btn wishlist-toggle" data-id="koenigsball" aria-label="Zur Wunschliste"><i class="far fa-heart"></i></button>
+                            <button class="action-btn quick-view-btn" aria-label="Schnellansicht"><i class="fas fa-eye"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Spielzeug</span>
+                        <h3 class="product-title">KönigsBall – Unzerstörbarer Spielball</h3>
+                        <div class="product-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-count">(312)</span>
+                        </div>
+                        <p class="product-desc">Aus natürlichem Kautschuk, bissfest und perfekt zum Apportieren. Springt unberechenbar – für maximalen Spielspaß!</p>
+                        <div class="product-price">
+                            <span class="price-current">24,99 €</span>
+                        </div>
+                        <button class="btn btn-add-cart" data-id="koenigsball" data-name="KönigsBall Spielball" data-price="24.99" data-img="https://images.unsplash.com/photo-1535930749574-1399327ce78f?w=150&h=150&fit=crop">
+                            <i class="fas fa-shopping-bag"></i> In den Warenkorb
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card" data-category="spielzeug" data-price="34.99" data-rating="4.7" data-date="2024-03">
+                    <div class="product-img">
+                        <span class="product-badge badge-new">Neu</span>
+                        <img src="https://images.unsplash.com/photo-1560807707-8cc77767d783?w=400&h=400&fit=crop" alt="DenkSpiel Pro – Intelligenzspielzeug" loading="lazy">
+                        <div class="product-actions-overlay">
+                            <button class="action-btn wishlist-toggle" data-id="denkspiel" aria-label="Zur Wunschliste"><i class="far fa-heart"></i></button>
+                            <button class="action-btn quick-view-btn" aria-label="Schnellansicht"><i class="fas fa-eye"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Spielzeug</span>
+                        <h3 class="product-title">DenkSpiel Pro – Intelligenzspielzeug</h3>
+                        <div class="product-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-count">(189)</span>
+                        </div>
+                        <p class="product-desc">Fördere die geistige Fitness deines Hundes mit diesem interaktiven Futterpuzzle. 3 Schwierigkeitsstufen für grenzenlosen Spaß.</p>
+                        <div class="product-price">
+                            <span class="price-current">34,99 €</span>
+                        </div>
+                        <button class="btn btn-add-cart" data-id="denkspiel" data-name="DenkSpiel Pro" data-price="34.99" data-img="https://images.unsplash.com/photo-1560807707-8cc77767d783?w=150&h=150&fit=crop">
+                            <i class="fas fa-shopping-bag"></i> In den Warenkorb
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card" data-category="betten" data-price="59.99" data-rating="4.9" data-date="2024-02">
+                    <div class="product-img">
+                        <span class="product-badge badge-empfohlen">Empfohlen</span>
+                        <img src="https://images.unsplash.com/photo-1583337130417-13571571d694?w=400&h=400&fit=crop" alt="CloudNest Kuschelhöhle" loading="lazy">
+                        <div class="product-actions-overlay">
+                            <button class="action-btn wishlist-toggle" data-id="cloudnest" aria-label="Zur Wunschliste"><i class="far fa-heart"></i></button>
+                            <button class="action-btn quick-view-btn" aria-label="Schnellansicht"><i class="fas fa-eye"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Betten</span>
+                        <h3 class="product-title">CloudNest Kuschelhöhle</h3>
+                        <div class="product-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-count">(523)</span>
+                        </div>
+                        <p class="product-desc">Die gemütlichste Höhle für deinen Liebling. Samtweicher Plüsch, wärmeisoliert und in 4 Farben erhältlich. Perfekt für kleine bis mittlere Hunde.</p>
+                        <div class="product-price">
+                            <span class="price-old">74,99 €</span>
+                            <span class="price-current">59,99 €</span>
+                            <span class="price-save-sm">-20%</span>
+                        </div>
+                        <button class="btn btn-add-cart" data-id="cloudnest" data-name="CloudNest Kuschelhöhle" data-price="59.99" data-img="https://images.unsplash.com/photo-1583337130417-13571571d694?w=150&h=150&fit=crop">
+                            <i class="fas fa-shopping-bag"></i> In den Warenkorb
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card" data-category="futter" data-price="39.99" data-rating="4.8" data-date="2024-01">
+                    <div class="product-img">
+                        <span class="product-badge badge-bestseller">Bestseller</span>
+                        <img src="https://images.unsplash.com/photo-1568640347023-a616a30bc3bd?w=400&h=400&fit=crop" alt="VitalBites Premium Trockenfutter" loading="lazy">
+                        <div class="product-actions-overlay">
+                            <button class="action-btn wishlist-toggle" data-id="vitalbites" aria-label="Zur Wunschliste"><i class="far fa-heart"></i></button>
+                            <button class="action-btn quick-view-btn" aria-label="Schnellansicht"><i class="fas fa-eye"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Futter</span>
+                        <h3 class="product-title">VitalBites Premium Trockenfutter</h3>
+                        <div class="product-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-count">(756)</span>
+                        </div>
+                        <p class="product-desc">Getreidefreies Premium-Trockenfutter mit frischem Lachs & Süßkartoffel. Reich an Omega-3, perfekt für glänzendes Fell und starke Gelenke.</p>
+                        <div class="product-price">
+                            <span class="price-current">39,99 €</span>
+                            <span class="price-per">3,33 € / kg</span>
+                        </div>
+                        <button class="btn btn-add-cart" data-id="vitalbites" data-name="VitalBites Trockenfutter" data-price="39.99" data-img="https://images.unsplash.com/photo-1568640347023-a616a30bc3bd?w=150&h=150&fit=crop">
+                            <i class="fas fa-shopping-bag"></i> In den Warenkorb
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card" data-category="spielzeug" data-price="19.99" data-rating="4.6" data-date="2024-04">
+                    <div class="product-img">
+                        <span class="product-badge badge-new">Neu</span>
+                        <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=400&h=400&fit=crop" alt="KnisterFuchs Plüschtier" loading="lazy">
+                        <div class="product-actions-overlay">
+                            <button class="action-btn wishlist-toggle" data-id="knisterfuchs" aria-label="Zur Wunschliste"><i class="far fa-heart"></i></button>
+                            <button class="action-btn quick-view-btn" aria-label="Schnellansicht"><i class="fas fa-eye"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Spielzeug</span>
+                        <h3 class="product-title">KnisterFuchs – Kuschel-Plüschtier</h3>
+                        <div class="product-rating">
+                            <span class="stars">★★★★☆</span>
+                            <span class="rating-count">(234)</span>
+                        </div>
+                        <p class="product-desc">Weicher Plüschfuchs mit integriertem Knister- und Quietsch-Element. Perfekt zum Kuscheln und sanften Spielen – ohne verschluckbare Teile.</p>
+                        <div class="product-price">
+                            <span class="price-current">19,99 €</span>
+                        </div>
+                        <button class="btn btn-add-cart" data-id="knisterfuchs" data-name="KnisterFuchs Plüschtier" data-price="19.99" data-img="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=150&h=150&fit=crop">
+                            <i class="fas fa-shopping-bag"></i> In den Warenkorb
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card" data-category="zubehoer" data-price="44.99" data-rating="4.7" data-date="2024-02">
+                    <div class="product-img">
+                        <span class="product-badge badge-limited">Limitiert</span>
+                        <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=400&h=400&fit=crop" alt="RoyalWalk Geschirr-Set" loading="lazy">
+                        <div class="product-actions-overlay">
+                            <button class="action-btn wishlist-toggle" data-id="royalwalk" aria-label="Zur Wunschliste"><i class="far fa-heart"></i></button>
+                            <button class="action-btn quick-view-btn" aria-label="Schnellansicht"><i class="fas fa-eye"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Zubehör</span>
+                        <h3 class="product-title">RoyalWalk Geschirr-Set – Roségold Edition</h3>
+                        <div class="product-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-count">(412)</span>
+                        </div>
+                        <p class="product-desc">Elegantes Geschirr mit passendem Leinenset in der limitierten Roségold-Edition. Weiches Neopren-Polster, reflektierende Nähte, verstellbar.</p>
+                        <div class="product-price">
+                            <span class="price-current">44,99 €</span>
+                        </div>
+                        <button class="btn btn-add-cart" data-id="royalwalk" data-name="RoyalWalk Geschirr-Set" data-price="44.99" data-img="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=150&h=150&fit=crop">
+                            <i class="fas fa-shopping-bag"></i> In den Warenkorb
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 7 -->
+                <div class="product-card" data-category="futter" data-price="14.99" data-rating="4.9" data-date="2024-03">
+                    <div class="product-img">
+                        <span class="product-badge badge-empfohlen">Empfohlen</span>
+                        <img src="https://images.unsplash.com/photo-1601758124510-52d02ddb7cbd?w=400&h=400&fit=crop" alt="TreatBox Leckerli-Auswahl" loading="lazy">
+                        <div class="product-actions-overlay">
+                            <button class="action-btn wishlist-toggle" data-id="treatbox" aria-label="Zur Wunschliste"><i class="far fa-heart"></i></button>
+                            <button class="action-btn quick-view-btn" aria-label="Schnellansicht"><i class="fas fa-eye"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Futter</span>
+                        <h3 class="product-title">TreatBox – Premium Leckerli-Auswahl</h3>
+                        <div class="product-rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-count">(891)</span>
+                        </div>
+                        <p class="product-desc">Handgemachte Leckerlis in 5 Geschmacksrichtungen. Ohne Zucker, ohne Getreide, ohne Konservierungsstoffe. Perfekt für Training und Belohnung.</p>
+                        <div class="product-price">
+                            <span class="price-current">14,99 €</span>
+                            <span class="price-per">29,98 € / kg</span>
+                        </div>
+                        <button class="btn btn-add-cart" data-id="treatbox" data-name="TreatBox Leckerli-Auswahl" data-price="14.99" data-img="https://images.unsplash.com/photo-1601758124510-52d02ddb7cbd?w=150&h=150&fit=crop">
+                            <i class="fas fa-shopping-bag"></i> In den Warenkorb
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== BUNDLE ANGEBOTE ========== -->
+    <section class="bundles-section" id="bundles">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">🎁 Spar-Sets</span>
+                <h2 class="section-title">Bundle-Angebote – <span class="text-gradient">Mehr sparen, mehr Freude</span></h2>
+                <p class="section-subtitle">Unsere beliebtesten Kombinationen zum Vorteilspreis. Perfekt zusammengestellt für glückliche Hunde.</p>
+            </div>
+            <div class="bundles-grid">
+                <div class="bundle-card">
+                    <div class="bundle-badge">Spare 25%</div>
+                    <div class="bundle-images">
+                        <img src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=200&h=200&fit=crop" alt="Hundebett" class="bundle-img-1">
+                        <span class="bundle-plus">+</span>
+                        <img src="https://images.unsplash.com/photo-1583337130417-13571571d694?w=200&h=200&fit=crop" alt="Kuscheldecke" class="bundle-img-2">
+                    </div>
+                    <h3>Schlaf & Traum Set</h3>
+                    <p>Royal Comfort Bett + CloudNest Kuschelhöhle – alles für den perfekten Schlafplatz.</p>
+                    <div class="bundle-price">
+                        <span class="price-old">159,98 €</span>
+                        <span class="price-new">119,99 €</span>
+                    </div>
+                    <button class="btn btn-primary btn-full" data-id="bundle-schlaf" data-name="Schlaf & Traum Set" data-price="119.99" onclick="addBundleToCart(this)">
+                        <i class="fas fa-shopping-bag"></i> Bundle in den Warenkorb
+                    </button>
+                </div>
+                <div class="bundle-card bundle-featured">
+                    <div class="bundle-badge">Beliebtestes Set</div>
+                    <div class="bundle-images">
+                        <img src="https://images.unsplash.com/photo-1535930749574-1399327ce78f?w=200&h=200&fit=crop" alt="Spielball" class="bundle-img-1">
+                        <span class="bundle-plus">+</span>
+                        <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=200&h=200&fit=crop" alt="Plüschtier" class="bundle-img-2">
+                        <span class="bundle-plus">+</span>
+                        <img src="https://images.unsplash.com/photo-1560807707-8cc77767d783?w=200&h=200&fit=crop" alt="Denkspiel" class="bundle-img-3">
+                    </div>
+                    <h3>Spiel & Spaß Deluxe Set</h3>
+                    <p>KönigsBall + KnisterFuchs + DenkSpiel Pro – das ultimative Spielzeug-Paket für deinen Abenteurer!</p>
+                    <div class="bundle-price">
+                        <span class="price-old">79,97 €</span>
+                        <span class="price-new">59,99 €</span>
+                    </div>
+                    <button class="btn btn-primary btn-full" data-id="bundle-spiel" data-name="Spiel & Spaß Deluxe Set" data-price="59.99" onclick="addBundleToCart(this)">
+                        <i class="fas fa-shopping-bag"></i> Bundle in den Warenkorb
+                    </button>
+                </div>
+                <div class="bundle-card">
+                    <div class="bundle-badge">Spare 20%</div>
+                    <div class="bundle-images">
+                        <img src="https://images.unsplash.com/photo-1568640347023-a616a30bc3bd?w=200&h=200&fit=crop" alt="Futter" class="bundle-img-1">
+                        <span class="bundle-plus">+</span>
+                        <img src="https://images.unsplash.com/photo-1601758124510-52d02ddb7cbd?w=200&h=200&fit=crop" alt="Leckerlis" class="bundle-img-2">
+                    </div>
+                    <h3>Genießer-Paket</h3>
+                    <p>VitalBites Premium Trockenfutter + TreatBox Leckerlis – für den anspruchsvollen Gaumen.</p>
+                    <div class="bundle-price">
+                        <span class="price-old">54,98 €</span>
+                        <span class="price-new">43,99 €</span>
+                    </div>
+                    <button class="btn btn-primary btn-full" data-id="bundle-geniesser" data-name="Genießer-Paket" data-price="43.99" onclick="addBundleToCart(this)">
+                        <i class="fas fa-shopping-bag"></i> Bundle in den Warenkorb
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SPIELZEUG-FINDER ========== -->
+    <section class="toy-finder-section">
+        <div class="container">
+            <div class="toy-finder">
+                <div class="toy-finder-content">
+                    <span class="section-badge">🎯 Spielzeug-Finder</span>
+                    <h2>Finde das perfekte Spielzeug<br><span class="text-gradient">für deinen Hund</span></h2>
+                    <p>Beantworte 3 kurze Fragen und wir empfehlen dir das ideale Spielzeug für deinen Vierbeiner!</p>
+                    <div class="finder-steps" id="finderSteps">
+                        <div class="finder-step active" id="finderStep1">
+                            <h4>Wie groß ist dein Hund?</h4>
+                            <div class="finder-options">
+                                <button class="finder-option" onclick="finderSelect(1, 'klein')">
+                                    <span class="finder-emoji">🐕</span>
+                                    Klein (bis 10kg)
+                                </button>
+                                <button class="finder-option" onclick="finderSelect(1, 'mittel')">
+                                    <span class="finder-emoji">🦮</span>
+                                    Mittel (10-25kg)
+                                </button>
+                                <button class="finder-option" onclick="finderSelect(1, 'gross')">
+                                    <span class="finder-emoji">🐕‍🦺</span>
+                                    Groß (über 25kg)
+                                </button>
+                            </div>
+                        </div>
+                        <div class="finder-step" id="finderStep2">
+                            <h4>Was liebt dein Hund am meisten?</h4>
+                            <div class="finder-options">
+                                <button class="finder-option" onclick="finderSelect(2, 'kauen')">
+                                    <span class="finder-emoji">🦴</span>
+                                    Kauen & Nagen
+                                </button>
+                                <button class="finder-option" onclick="finderSelect(2, 'apportieren')">
+                                    <span class="finder-emoji">🎾</span>
+                                    Apportieren & Rennen
+                                </button>
+                                <button class="finder-option" onclick="finderSelect(2, 'kuscheln')">
+                                    <span class="finder-emoji">🧸</span>
+                                    Kuscheln & Schlafen
+                                </button>
+                            </div>
+                        </div>
+                        <div class="finder-step" id="finderStep3">
+                            <h4>Wie kaukräftig ist dein Hund?</h4>
+                            <div class="finder-options">
+                                <button class="finder-option" onclick="finderSelect(3, 'sanft')">
+                                    <span class="finder-emoji">😇</span>
+                                    Sanft & vorsichtig
+                                </button>
+                                <button class="finder-option" onclick="finderSelect(3, 'normal')">
+                                    <span class="finder-emoji">💪</span>
+                                    Normal
+                                </button>
+                                <button class="finder-option" onclick="finderSelect(3, 'stark')">
+                                    <span class="finder-emoji">🦖</span>
+                                    Super-Kauer
+                                </button>
+                            </div>
+                        </div>
+                        <div class="finder-result" id="finderResult" style="display:none;">
+                            <div class="finder-result-icon">🎉</div>
+                            <h4>Perfekt! Unsere Empfehlung für dich:</h4>
+                            <div class="finder-recommendation" id="finderRecommendation"></div>
+                            <button class="btn btn-outline" onclick="resetFinder()">Nochmal starten</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="toy-finder-image">
+                    <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=500&h=600&fit=crop" alt="Glücklicher Hund beim Spielen" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== WARUM 20for7Pets ========== -->
+    <section class="why-us-section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">💛 Unser Versprechen</span>
+                <h2 class="section-title">Warum <span class="text-gradient">20for7Pets</span>?</h2>
+                <p class="section-subtitle">Weil dein Hund 20 Stunden am Tag für dich da ist, 7 Tage die Woche – verdient er nur das Beste.</p>
+            </div>
+            <div class="why-us-grid">
+                <div class="why-card">
+                    <div class="why-icon"><i class="fas fa-gem"></i></div>
+                    <h3>Premium Qualität</h3>
+                    <p>Jedes Produkt wird sorgfältig ausgewählt, auf Schadstoffe geprüft und von echten Hundeexperten bewertet. Nur das Beste schafft es in unser Sortiment.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon"><i class="fas fa-heart"></i></div>
+                    <h3>Mit Liebe kuratiert</h3>
+                    <p>Wir sind selbst leidenschaftliche Hundebesitzer. Jedes Produkt, das wir anbieten, nutzen wir auch für unsere eigenen Vierbeiner. Ehrlich und authentisch.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon"><i class="fas fa-stethoscope"></i></div>
+                    <h3>Tierärztlich beraten</h3>
+                    <p>Unser Team arbeitet eng mit Tierärzten und Hundetrainern zusammen, um dir Produkte zu bieten, die nicht nur Spaß machen, sondern auch gesund sind.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon"><i class="fas fa-leaf"></i></div>
+                    <h3>Nachhaltig & Fair</h3>
+                    <p>Wir setzen auf nachhaltige Materialien, umweltfreundliche Verpackungen und faire Produktionsbedingungen. Gut für deinen Hund und die Welt.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon"><i class="fas fa-headset"></i></div>
+                    <h3>Persönlicher Service</h3>
+                    <p>Unser Team steht dir bei jeder Frage zur Seite – per Chat, E-Mail oder Telefon. Schnell, freundlich und kompetent. Wir sprechen auch Wau!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== KUNDENBEWERTUNGEN ========== -->
+    <section class="reviews-section" id="reviews">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">⭐ Kundenstimmen</span>
+                <h2 class="section-title">Lieblinge unserer <span class="text-gradient">Kunden</span></h2>
+                <p class="section-subtitle">Über 12.000 zufriedene Hundebesitzer können nicht irren.</p>
+            </div>
+            <div class="reviews-summary">
+                <div class="reviews-score">
+                    <span class="score-number">4.9</span>
+                    <div class="score-stars">★★★★★</div>
+                    <span class="score-count">Basierend auf 2.847 Bewertungen</span>
+                </div>
+                <div class="reviews-bars">
+                    <div class="review-bar"><span>5 ★</span><div class="bar"><div class="bar-fill" style="width:87%"></div></div><span>87%</span></div>
+                    <div class="review-bar"><span>4 ★</span><div class="bar"><div class="bar-fill" style="width:9%"></div></div><span>9%</span></div>
+                    <div class="review-bar"><span>3 ★</span><div class="bar"><div class="bar-fill" style="width:3%"></div></div><span>3%</span></div>
+                    <div class="review-bar"><span>2 ★</span><div class="bar"><div class="bar-fill" style="width:1%"></div></div><span>1%</span></div>
+                    <div class="review-bar"><span>1 ★</span><div class="bar"><div class="bar-fill" style="width:0%"></div></div><span>0%</span></div>
+                </div>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="review-avatar">SB</div>
+                        <div class="review-meta">
+                            <strong>Sandra B.</strong>
+                            <span class="review-date">vor 3 Tagen</span>
+                        </div>
+                        <span class="review-verified"><i class="fas fa-check-circle"></i> Verifizierter Kauf</span>
+                    </div>
+                    <div class="review-stars">★★★★★</div>
+                    <h4>Unser Buddy liebt sein neues Bett!</h4>
+                    <p>Das Royal Comfort Bett hat unsere Erwartungen übertroffen. Buddy hat sich sofort reingelegt und schläft jetzt viel ruhiger. Die Qualität ist wirklich Premium – weich, stabil und sieht toll aus. Absolut empfehlenswert!</p>
+                    <div class="review-product">
+                        <img src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=50&h=50&fit=crop" alt="">
+                        <span>Royal Comfort Hundebett</span>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="review-avatar">TM</div>
+                        <div class="review-meta">
+                            <strong>Thomas M.</strong>
+                            <span class="review-date">vor 1 Woche</span>
+                        </div>
+                        <span class="review-verified"><i class="fas fa-check-circle"></i> Verifizierter Kauf</span>
+                    </div>
+                    <div class="review-stars">★★★★★</div>
+                    <h4>Endlich ein Ball, der hält!</h4>
+                    <p>Unser Schäferhund Rex zerstört normalerweise alles in Minuten. Der KönigsBall hält jetzt schon seit 3 Wochen! Mega robust, springt super und Rex ist begeistert. Habe gleich 2 Stück nachbestellt.</p>
+                    <div class="review-product">
+                        <img src="https://images.unsplash.com/photo-1535930749574-1399327ce78f?w=50&h=50&fit=crop" alt="">
+                        <span>KönigsBall Spielball</span>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="review-avatar">LK</div>
+                        <div class="review-meta">
+                            <strong>Lisa K.</strong>
+                            <span class="review-date">vor 2 Wochen</span>
+                        </div>
+                        <span class="review-verified"><i class="fas fa-check-circle"></i> Verifizierter Kauf</span>
+                    </div>
+                    <div class="review-stars">★★★★★</div>
+                    <h4>Leckerlis wie selbstgemacht 🐾</h4>
+                    <p>Die TreatBox ist der Hit! Meine kleine Bella frisst normalerweise wählerisch, aber diese Leckerlis verschlingt sie. Man merkt die Qualität und dass keine komischen Zusätze drin sind. Der Kundenservice ist auch top!</p>
+                    <div class="review-product">
+                        <img src="https://images.unsplash.com/photo-1601758124510-52d02ddb7cbd?w=50&h=50&fit=crop" alt="">
+                        <span>TreatBox Leckerli-Auswahl</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SAISONALES HIGHLIGHT ========== -->
+    <section class="seasonal-section">
+        <div class="container">
+            <div class="seasonal-banner">
+                <div class="seasonal-content">
+                    <span class="seasonal-badge">☀️ Sommer-Special 2024</span>
+                    <h2>Sommer-Sale:<br>Bis zu <span class="text-rosegold">30% Rabatt</span></h2>
+                    <p>Mach deinen Liebling fit für den Sommer! Entdecke erfrischendes Spielzeug, leichte Betten und kühle Snacks zum Aktionspreis.</p>
+                    <div class="seasonal-timer">
+                        <div class="timer-block"><span id="timerDays">07</span><small>Tage</small></div>
+                        <div class="timer-sep">:</div>
+                        <div class="timer-block"><span id="timerHours">14</span><small>Stunden</small></div>
+                        <div class="timer-sep">:</div>
+                        <div class="timer-block"><span id="timerMins">32</span><small>Minuten</small></div>
+                        <div class="timer-sep">:</div>
+                        <div class="timer-block"><span id="timerSecs">08</span><small>Sekunden</small></div>
+                    </div>
+                    <a href="#bestseller" class="btn btn-primary btn-lg">Jetzt Angebote sichern <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="seasonal-image">
+                    <img src="https://images.unsplash.com/photo-1530281700549-e82e7bf110d6?w=500&h=500&fit=crop" alt="Hund im Sommer" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== LOYALTY PROGRAMM ========== -->
+    <section class="loyalty-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">🏅 Treueprogramm</span>
+                <h2 class="section-title"><span class="text-gradient">PfotenPunkte</span> – Treue, die sich lohnt</h2>
+                <p class="section-subtitle">Weil Loyalität in unserer Natur liegt – genau wie bei deinem Hund.</p>
+            </div>
+            <div class="loyalty-grid">
+                <div class="loyalty-step">
+                    <div class="loyalty-number">1</div>
+                    <div class="loyalty-icon">🛍️</div>
+                    <h3>Einkaufen</h3>
+                    <p>Sammle bei jedem Einkauf automatisch PfotenPunkte – 1€ = 10 Punkte.</p>
+                </div>
+                <div class="loyalty-arrow"><i class="fas fa-chevron-right"></i></div>
+                <div class="loyalty-step">
+                    <div class="loyalty-number">2</div>
+                    <div class="loyalty-icon">⭐</div>
+                    <h3>Punkte sammeln</h3>
+                    <p>Bonus-Punkte durch Bewertungen, Empfehlungen und an deinem Geburtstag!</p>
+                </div>
+                <div class="loyalty-arrow"><i class="fas fa-chevron-right"></i></div>
+                <div class="loyalty-step">
+                    <div class="loyalty-number">3</div>
+                    <div class="loyalty-icon">🎁</div>
+                    <h3>Belohnungen einlösen</h3>
+                    <p>Tausche Punkte gegen Rabatte, Gratis-Produkte oder exklusive Überraschungen!</p>
+                </div>
+            </div>
+            <div class="loyalty-tiers">
+                <div class="tier-card tier-bronze">
+                    <div class="tier-name">🥉 Bronze Pfote</div>
+                    <div class="tier-points">0 – 999 Punkte</div>
+                    <ul>
+                        <li>5% Willkommens-Rabatt</li>
+                        <li>Geburtstagsüberraschung</li>
+                        <li>Exklusive Newsletter-Deals</li>
+                    </ul>
+                </div>
+                <div class="tier-card tier-silver">
+                    <div class="tier-name">🥈 Silber Pfote</div>
+                    <div class="tier-points">1.000 – 4.999 Punkte</div>
+                    <ul>
+                        <li>Alle Bronze-Vorteile</li>
+                        <li>10% auf jede Bestellung</li>
+                        <li>Kostenloser Versand immer</li>
+                        <li>Frühzugang zu Sales</li>
+                    </ul>
+                </div>
+                <div class="tier-card tier-gold">
+                    <div class="tier-name">🥇 Gold Pfote</div>
+                    <div class="tier-points">5.000+ Punkte</div>
+                    <ul>
+                        <li>Alle Silber-Vorteile</li>
+                        <li>15% auf jede Bestellung</li>
+                        <li>Monatliche Überraschungsbox</li>
+                        <li>VIP-Kundenservice</li>
+                        <li>Exklusive limitierte Produkte</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="loyalty-cta">
+                <a href="pages/account.html" class="btn btn-primary btn-lg"><i class="fas fa-paw"></i> Jetzt kostenlos anmelden</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== NEWSLETTER ========== -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-card">
+                <div class="newsletter-content">
+                    <div class="newsletter-icon">📬</div>
+                    <h2>Bleib auf dem Laufenden!</h2>
+                    <p>Erhalte exklusive Angebote, Pflegetipps und süße Hundefotos direkt in dein Postfach. <strong>+10% Rabatt</strong> auf deine erste Bestellung!</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <div class="newsletter-input-group">
+                            <input type="email" placeholder="Deine E-Mail-Adresse" required>
+                            <button type="submit" class="btn btn-primary">
+                                <span class="btn-text">Abonnieren</span>
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </div>
+                        <p class="newsletter-hint"><i class="fas fa-lock"></i> Kein Spam – versprochen! Jederzeit abbestellbar.</p>
+                    </form>
+                    <div class="newsletter-success" id="newsletterSuccess" style="display:none;">
+                        <div class="success-icon">🎉</div>
+                        <h3>Wau, willkommen im Rudel!</h3>
+                        <p>Dein 10%-Rabattcode <strong>WOOF10</strong> wartet in deinem Posteingang.</p>
+                    </div>
+                </div>
+                <div class="newsletter-image">
+                    <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=400&h=400&fit=crop" alt="Süßer Hund" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== ZULETZT ANGESEHEN ========== -->
+    <section class="recently-viewed-section" id="recentlyViewed" style="display:none;">
+        <div class="container">
+            <div class="section-header-sm">
+                <h3>👀 Zuletzt angesehen</h3>
+            </div>
+            <div class="recently-viewed-scroll" id="recentlyViewedGrid"></div>
+        </div>
+    </section>
+
+    <!-- ========== TRUST / FAQ ========== -->
+    <section class="trust-section">
+        <div class="container">
+            <div class="trust-badges-row">
+                <div class="trust-badge-item">
+                    <i class="fas fa-lock"></i>
+                    <span>SSL-Verschlüsselt</span>
+                </div>
+                <div class="trust-badge-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>Käuferschutz</span>
+                </div>
+                <div class="trust-badge-item">
+                    <i class="fas fa-truck"></i>
+                    <span>Kostenloser Versand ab 49€</span>
+                </div>
+                <div class="trust-badge-item">
+                    <i class="fas fa-undo"></i>
+                    <span>30 Tage Rückgabe</span>
+                </div>
+                <div class="trust-badge-item">
+                    <i class="fas fa-credit-card"></i>
+                    <span>Sichere Zahlung</span>
+                </div>
+                <div class="trust-badge-item">
+                    <i class="fas fa-headset"></i>
+                    <span>24/7 Support</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq-section" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">❓ Häufige Fragen</span>
+                <h2 class="section-title">Wir haben <span class="text-gradient">Antworten</span></h2>
+            </div>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Wie lange dauert der Versand?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Bestellungen innerhalb Deutschlands werden in der Regel innerhalb von 2–3 Werktagen geliefert. Expressversand (1 Werktag) ist gegen Aufpreis möglich. Österreich und Schweiz: 3–5 Werktage.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Kann ich Produkte zurückgeben?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Ja! Du hast 30 Tage Zeit, Produkte kostenlos zurückzusenden. Kontaktiere einfach unseren Kundenservice und wir kümmern uns um alles. Deine Zufriedenheit ist uns wichtig.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Sind die Produkte für alle Hunderassen geeignet?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Unsere Produkte sind für Hunde aller Größen und Rassen konzipiert. Bei vielen Produkten (z.B. Betten, Geschirr) bieten wir verschiedene Größen an. Im Zweifelsfall beraten wir dich gerne persönlich.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Welche Zahlungsmethoden akzeptiert ihr?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Wir akzeptieren PayPal, Kreditkarte (Visa, Mastercard, Amex), Klarna (Rechnung & Ratenzahlung), Apple Pay, Google Pay und Sofortüberweisung. Alle Zahlungen sind SSL-verschlüsselt und sicher.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Wie funktioniert das PfotenPunkte-Programm?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Bei jedem Einkauf sammelst du automatisch PfotenPunkte (1€ = 10 Punkte). Zusätzlich gibt es Bonuspunkte für Bewertungen und Empfehlungen. Punkte können gegen Rabatte und Gratis-Produkte eingelöst werden.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        <span class="logo-icon">🐾</span>
+                        <span class="logo-text">
+                            <span class="logo-main">20for7</span><span class="logo-accent">Pets</span>
+                        </span>
+                    </a>
+                    <p>Liebevoll kuratiertes Premium-Hundezubehör für deinen besten Freund. Weil dein Hund 20 Stunden am Tag für dich da ist, 7 Tage die Woche.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="#spielzeug">Spielzeug</a></li>
+                        <li><a href="#betten">Betten & Höhlen</a></li>
+                        <li><a href="#futter">Futter & Snacks</a></li>
+                        <li><a href="#zubehoer">Zubehör</a></li>
+                        <li><a href="#bundles">Bundle-Angebote</a></li>
+                        <li><a href="#bestseller">Bestseller</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Kundenservice</h4>
+                    <ul>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#">Versand & Lieferung</a></li>
+                        <li><a href="#">Rückgabe & Umtausch</a></li>
+                        <li><a href="#">Kontakt</a></li>
+                        <li><a href="#">Sendungsverfolgung</a></li>
+                        <li><a href="#">Größenberatung</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Über uns</h4>
+                    <ul>
+                        <li><a href="#about">Unsere Geschichte</a></li>
+                        <li><a href="#">Nachhaltigkeit</a></li>
+                        <li><a href="#">Blog & Hundetipps</a></li>
+                        <li><a href="#">Impressum</a></li>
+                        <li><a href="#">Datenschutz</a></li>
+                        <li><a href="#">AGB</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Kontakt</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-envelope"></i> woof@20for7pets.de</li>
+                        <li><i class="fas fa-phone"></i> +49 30 1234 567 89</li>
+                        <li><i class="fas fa-clock"></i> Mo–Fr: 9–18 Uhr</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Berlin, Deutschland</li>
+                    </ul>
+                    <div class="payment-methods">
+                        <h4>Zahlungsmethoden</h4>
+                        <div class="payment-icons">
+                            <span class="payment-icon" title="PayPal"><i class="fab fa-paypal"></i></span>
+                            <span class="payment-icon" title="Visa"><i class="fab fa-cc-visa"></i></span>
+                            <span class="payment-icon" title="Mastercard"><i class="fab fa-cc-mastercard"></i></span>
+                            <span class="payment-icon" title="Apple Pay"><i class="fab fa-apple-pay"></i></span>
+                            <span class="payment-icon" title="Klarna"><i class="fas fa-credit-card"></i></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 20for7Pets. Alle Rechte vorbehalten. Mit 🐾 gemacht in Berlin.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Impressum</a>
+                    <a href="#">Datenschutz</a>
+                    <a href="#">AGB</a>
+                    <a href="#">Cookie-Einstellungen</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========== BACK TO TOP ========== -->
+    <button class="back-to-top" id="backToTop" aria-label="Nach oben">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- ========== COOKIE BANNER ========== -->
+    <div class="cookie-banner" id="cookieBanner">
+        <div class="cookie-content">
+            <div class="cookie-text">
+                <h4>🍪 Wir nutzen Cookies</h4>
+                <p>Um dir das bestmögliche Einkaufserlebnis zu bieten, verwenden wir Cookies. <a href="#">Mehr erfahren</a></p>
+            </div>
+            <div class="cookie-actions">
+                <button class="btn btn-outline btn-sm" onclick="acceptCookies('essential')">Nur notwendige</button>
+                <button class="btn btn-primary btn-sm" onclick="acceptCookies('all')">Alle akzeptieren</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
